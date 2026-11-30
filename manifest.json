@@ -1,7 +1,7 @@
 {
-  "version": "0.3.0",
+  "version": "0.3.1",
   "url": "https://raw.githubusercontent.com/niikyy/soul-signal-terminaL-OTA-/main/os_s3.ino.bin",
   "sha256": "0e4fe7b249642822d6935653bf55d623806d4dd3ea0a82b4c138ff6c82491758",
   "size": 1120096,
-  "notes": "segundo OTA"
+  "notes": "OTA-3"
 }
