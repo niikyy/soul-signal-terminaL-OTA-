@@ -1,0 +1,15 @@
+# Name,   Type, SubType,  Offset,    Size,     Flags
+# ESP32-S3 16 MB - ARRANQUE DUAL S3-OS + Meshtastic (env os_s3_dual)
+#   app0 / app1  S3-OS (A/B: el OTA escribe siempre en el que NO esta corriendo, nunca en "mesh")
+#   mesh         la app de Meshtastic (se instala con tools/extract_app.py o desde el portal web)
+#   spiffs       LittleFS de Meshtastic (es el nombre que el usa)
+#   s3data       LittleFS de S3-OS (registro de eventos)
+#   nvs          compartida (cada firmware usa sus propios namespaces)
+nvs,      data, nvs,      0x9000,    0x5000,
+otadata,  data, ota,      0xe000,    0x2000,
+app0,     app,  ota_0,    0x10000,   0x380000,
+app1,     app,  ota_1,    0x390000,  0x380000,
+mesh,     app,  ota_2,    0x710000,  0x380000,
+spiffs,   data, spiffs,   0xA90000,  0x300000,
+s3data,   data, spiffs,   0xD90000,  0x260000,
+coredump, data, coredump, 0xFF0000,  0x10000,
